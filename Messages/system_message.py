@@ -6,7 +6,7 @@ ai_message = AIMessage(content="The capital of France is Paris.")
 
 # print the entire system message object
 print(system_message) 
-# content='You are a helpful assistant.' additional_kwargs={} response_metadata={}
+# Response: content='You are a helpful assistant.' additional_kwargs={} response_metadata={}
 
 # only print the content of the system message
 print(system_message.content)
