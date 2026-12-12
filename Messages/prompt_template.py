@@ -14,6 +14,17 @@ llm = ChatOpenAI(
 
 prompt_template = PromptTemplate.from_template("explain {topic} in simple english")
 
+"""
+prompt_template = PromptTemplate.from_template(
+'''explain {topic} to a beginer
+use:
+-simple english
+-5 bullet point
+-One real life example
+'''
+)
+"""
+
 print(type(prompt_template)) #<class 'langchain_core.prompts.prompt.PromptTemplate'>
 
 input_text = input("enter topic:")
