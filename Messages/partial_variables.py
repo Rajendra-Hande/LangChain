@@ -26,6 +26,15 @@ prompt = prompt_template.invoke(
     }
 )
 print(prompt)
-response = llm.invoke(prompt)
 
+#Without using prompt template we can create dynamic prompt by using 
+#string concatination
+# Example:
+# "explain "+topic+ "at "+level+ "level"
+# OR
+# Using formated string
+# Example:
+# f"explain {python} at {beginner} level"
+
+response = llm.invoke(prompt)
 print(response.content)
