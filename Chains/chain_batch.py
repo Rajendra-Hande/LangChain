@@ -18,7 +18,7 @@ parser = StrOutputParser()
 
 chain = prompt | model | parser
 
-respose = chain.batch(
+responses = chain.batch(
     [
         {"topic": "python"},
         {"topic": "Langchain"},
@@ -26,7 +26,14 @@ respose = chain.batch(
     ]
 )
 
-print(respose)
+print(responses)
+
+#or
+
+for response in responses:
+    print(response)
+    print()
+
 
 
 
