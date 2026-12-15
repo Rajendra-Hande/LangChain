@@ -26,6 +26,8 @@ respose = chain.invoke({
 
 print(respose)
 
+chain.get_graph().print_ascii()
+
 
 
 

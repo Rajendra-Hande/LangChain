@@ -6,7 +6,7 @@ import os
 
 load_dotenv()
 
-prompt = ChatPromptTemplate.from_template("Explain {topic} in simple language in 2 lines")
+prompt = ChatPromptTemplate.from_template("Explain {topic} in simple words in 2 lines")
 
 model = ChatOpenAI(
     model="openai/gpt-4o-mini",
