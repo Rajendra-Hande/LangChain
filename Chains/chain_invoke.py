@@ -21,7 +21,7 @@ chain = prompt | model | parser
 query = input("enter the question:")
 
 respose = chain.invoke({
-    "topic": query
+    "topic": query    
 })
 
 print(respose)
