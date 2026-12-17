@@ -31,6 +31,7 @@ vector_store = Chroma.from_texts(
 )
 
 records = vector_store.get()
+print(records)
 print(f"collection name: {vector_store._collection.name}")
 print(f"\nTotal documents: {records["ids"]}")
 print(f"\nDocuments : {records["documents"]}")
