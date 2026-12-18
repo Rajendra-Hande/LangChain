@@ -49,9 +49,18 @@ result = vector_store.similarity_search_with_score(
 )  
 print(result) 
 
-result = vector_store.similarity_search_with_score(
+result = vector_store.similarity_search(
     query=question,
     k=3,
     filter={"id":1}
+)  
+print(f"After filter: {result}") 
+
+result = vector_store.similarity_search(
+    query=question,
+    k=3,
+    where_document={
+        "$contains":"Python"
+    }
 )  
 print(f"After filter: {result}") 
