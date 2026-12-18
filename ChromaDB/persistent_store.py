@@ -31,3 +31,7 @@ vector_store.add_documents(
 )
 
 print(f"Total Records added : {vector_store._collection.count()}")
+
+records = vector_store.get()
+
+print(records)
