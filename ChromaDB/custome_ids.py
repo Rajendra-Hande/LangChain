@@ -35,3 +35,11 @@ print(record["ids"])
 print(record["documents"])
 print(record["metadatas"])
 
+record = vetors.get(ids=["101"],include=["documents","metadatas","embeddings"])
+
+print(record["ids"])
+print(record["documents"])
+print(record["metadatas"])
+print(record["embeddings"])
+
+
