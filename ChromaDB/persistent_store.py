@@ -35,3 +35,12 @@ print(f"Total Records added : {vector_store._collection.count()}")
 records = vector_store.get()
 
 print(records)
+
+results = vector_store.similarity_search(
+    query = "Explain python",
+    k=3,    
+)
+
+for index,doc in enumerate(results,start=1):
+    print(f" first {index} document is : {doc.page_content}")
+
