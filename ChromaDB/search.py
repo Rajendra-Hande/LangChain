@@ -48,3 +48,10 @@ result = vector_store.similarity_search_with_score(
     k=3
 )  
 print(result) 
+
+result = vector_store.similarity_search_with_score(
+    query=question,
+    k=3,
+    filter={"id":1}
+)  
+print(f"After filter: {result}") 
