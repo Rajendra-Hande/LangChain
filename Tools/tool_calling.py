@@ -44,16 +44,18 @@ print(result)
 quary = HumanMessage('Can you multiply 3 and 5')
 messages = [quary]
 
+#Tool calling
 result = llm_with_tool.invoke(messages) 
 
 messages.append(result)
 
+#tool execution
 tool_result = multiply.invoke(result.tool_calls[0])
 
 messages.append(tool_result)
 
 final_result = llm_with_tool.invoke(messages) 
-print(final_result)
+print(final_result.content)
 
 
 
