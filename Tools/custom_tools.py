@@ -67,4 +67,4 @@ print(result2)
 
 print(multiply_tool2.name)
 print(multiply_tool2.description)
-print(multiply_tool2.args)
+
