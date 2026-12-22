@@ -49,17 +49,22 @@ print(multiply_tool.args_schema.model_json_schema)
 
 
 # Third way to create tool using BaseTool
-class MultiplyInput(BaseModel):
-    a:int = Field(required=True, description="First number" )
-    b:int = Field(required=True, description="Second number" )
-
 
 class MultiplyTool(BaseTool):
     name : str = "multiply",
     description : str = "Multiplication of two numbers"
     args_schema : Type[BaseModel] = MultiplyInput
 
-    def _run(self, a:int, b:int)->int:
+    def _run(self, a : int, b : int)->int:
         return a*b
 
+multiply_tool2 = MultiplyTool()
 
+result2 = multiply_tool2.invoke({"a":5,"b":6})
+
+print("-----------------------------------------")
+print(result2)
+
+print(multiply_tool2.name)
+print(multiply_tool2.description)
+print(multiply_tool2.args)
